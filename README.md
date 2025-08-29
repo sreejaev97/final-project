@@ -1,1 +1,2 @@
-# final-project
+This is my first main project in data analytics
+This project analyzes product sales data across different regions to uncover meaningful business insights. The dataset contains transaction-level details such as product, region, unit price, total sales, and profit. By applying data cleaning, exploratory data analysis (EDA), and visualization techniques, the project aims to identify key drivers of revenue and profit, customer buying patterns, and regional performance differences
